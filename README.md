@@ -1,2 +1,3 @@
-# kalturavideospeed
-Kaltura video speed Firefox extension
+# Kaltura video speed
+Firefox extension that allows to manage Kaltura video speed.
+
