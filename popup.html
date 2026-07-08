@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Video Speed</title>
+    <style>
+        body { font-family: sans-serif; padding: 10px; min-width: 200px; }
+        select, button { width: 100%; padding: 8px; margin-bottom: 10px; }
+        .applyButton { background-color: #2a7e2a; color: white; border: none; cursor: pointer; }
+        button { background-color: #5c5f66; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h3>Set Playback Speed</h3>
+    <select id="speedSelector">
+        <option value="0.75">0.75x</option>
+        <option value="1.0" selected>1.0x (Normal)</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="1.75">1.75x</option>
+        <option value="2.0">2.0x (Double)</option>
+        <option value="3.0">3.0x</option>
+    </select>
+    <button class="applyButton" id="applyButton">Apply Speed</button>
+    <p id="status"></p>
+    <script src="popup.js"></script>
+</body>
+</html>
