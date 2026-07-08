@@ -3,12 +3,21 @@
   "name": "Kaltura Video Speed Controller",
   "version": "1.4",
   "description": "Control HTML5 video playback speed on Kaltura. Before using this extension, please right click the video and select \"This Frame\" \\ \"Open Frame in New Tab\" then you can use the extension.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "kaltura-speed-controller@yourdomain.com",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
   "permissions": [
     "activeTab",
     "scripting",
     "storage",
-    "webNavigation",
-    "downloads"
+    "webNavigation"
   ],
   "action": {
     "default_popup": "popup.html",
@@ -19,7 +28,7 @@
   "content_scripts": [
     {
       "matches": ["*://*.kaltura.com/*", "*://cdnapisec.kaltura.com/*", "*://*.unitelma.it/*"],
-      "js": ["content_script.js"],
+      "js": ["content.js"],
       "run_at": "document_idle",
       "all_frames": true
     }
